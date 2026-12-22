@@ -30,3 +30,10 @@ The pinned lanes are Core 2026.10.0 and 2026.12.3, not a claim that every interv
 Tests must stay offline and use synthetic data. Exercise actual Home Assistant flows and lifecycle APIs; mock the provider boundary, not Home Assistant itself. Do not commit real API responses, APKs, credentials, personal playback history, or assistant workspace files.
 
 Dependency changes are proposed by Dependabot and reviewed before merging. Never silently update installed integrations.
+
+## Package installation for compatibility tests
+
+Use an external uv 0.13.4 or newer for the initial locked sync. The minimum
+Core test environment installs uv 0.12.23 as a transitive dependency. Keep
+it offline because its bundled CA list is affected by GHSA-hq85-5cpj-mr62.
+After syncing, prefix local test commands with `UV_OFFLINE=true` to match CI.
