@@ -7,13 +7,12 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-  "homeassistant==2026.10.0",
   "pytest-homeassistant-custom-component==0.13.371",
   {include-group = "tools"},
 ]
 latest = [
-  "homeassistant==2026.11.0",
-  "pytest-homeassistant==2026.11.0",
+  # The official harness requires exactly the matching Core release.
+  "pytest-homeassistant==2026.12.3",
   {include-group = "tools"},
 ]
 tools = [

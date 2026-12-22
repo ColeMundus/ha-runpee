@@ -15,8 +15,8 @@ LANES = {
         "probatio": "0.13.0",
     },
     "latest": {
-        "homeassistant": "2026.11.0",
-        "pytest-homeassistant": "2026.11.0",
+        "homeassistant": "2026.12.3",
+        "pytest-homeassistant": "2026.12.3",
         "aiohttp": "3.14.5",
         "probatio": "0.13.0",
     },
