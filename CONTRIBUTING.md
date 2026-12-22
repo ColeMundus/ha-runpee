@@ -25,7 +25,7 @@ uv run --no-sync pytest --cov=custom_components.runpee --cov-branch --cov-report
 unset UV_PROJECT_ENVIRONMENT
 ```
 
-The pinned lanes are Core 2026.10.0 and 2026.11.0, not a claim that every intervening release was independently tested. Clear inherited `PYTHONPATH`/`PYTHONHOME` overrides when running from an agent or another project's environment.
+The pinned lanes are Core 2026.10.0 and 2026.12.3, not a claim that every intervening release was independently tested. Clear inherited `PYTHONPATH`/`PYTHONHOME` overrides when running from an agent or another project's environment.
 
 Tests must stay offline and use synthetic data. Exercise actual Home Assistant flows and lifecycle APIs; mock the provider boundary, not Home Assistant itself. Do not commit real API responses, APKs, credentials, personal playback history, or assistant workspace files.
 

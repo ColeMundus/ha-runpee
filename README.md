@@ -3,7 +3,7 @@
 # RunPee for Home Assistant
 
 [![CI: workflow](docs/badges/ci.svg)](https://github.com/ColeMundus/ha-runpee/actions/workflows/ci.yml)
-[![HA tested: 2026.10.0 | 2026.11.0](docs/badges/compatibility.svg)](https://github.com/ColeMundus/ha-runpee/actions/workflows/ci.yml)
+[![HA tested: 2026.10.0 | 2026.12.3](docs/badges/compatibility.svg)](https://github.com/ColeMundus/ha-runpee/actions/workflows/ci.yml)
 [![License: MIT](docs/badges/license.svg)](LICENSE)
 [![Distribution: HACS custom](docs/badges/distribution.svg)](#installation)
 
