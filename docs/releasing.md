@@ -8,4 +8,4 @@
 6. Push the reviewed commit, verify remote CI, and inspect the downloaded manual-install artifact and checksum.
 7. Create an immutable version tag on the tested commit, verify it resolves to that commit, and publish a reviewed GitHub release.
 
-CI only builds nonpublishing artifacts. HACS uses the normal source repository layout; the manual-install ZIP is not configured as a HACS zip release.
+Build `dist/hacs.zip` with `python3 scripts/build_hacs.py` and attach it to the release alongside the versioned manual ZIP. The release workflow adds it if missing. HACS extracts `hacs.zip` directly into `custom_components/runpee/`.
